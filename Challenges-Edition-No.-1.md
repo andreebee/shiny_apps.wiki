@@ -29,7 +29,7 @@ _Resolution (1280x720):_
 
 <img src="https://i.ibb.co/t3J5G1w/image002.jpg" alt="MarineGEO circle logo" style="height: 100px; width:100px;"/>
 
-After inspecting the official documentation of [Ploty](https://plotly.com/python/axes/) there was a way to scale the x axis in relation to the y axis meaning that while one had a value let's say of 100px you could double the size for the y axis, a relation of 1:2. Check the documentation at **Fixed Ratio Axes**.
+After inspecting the official documentation of [Ploty](https://plotly.com/python/axes/) there was a way to scale the x axis in relation to the y axis meaning that while one had a value let's say of 100px you could double the size for the y axis, a relation of 1:2. Check the documentation at [Fixed Ratio Axes](https://plotly.com/python/axes/#fixed-ratio-axes).
 
 Using this handy tool I was able to fix the problem by forcing the ploty to use a ratio of 1:1. You can have a quick look into the final application [here](https://rconnect.f3.htw-berlin.de/connect/#/apps/52/access).
 
