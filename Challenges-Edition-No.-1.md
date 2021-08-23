@@ -37,7 +37,7 @@ Using this handy tool I was able to fix the problem by forcing the ploty to use 
 
 The intention for this application was to display a histogram with salaries distributions where there is a 5% with high salaries affecting the median and mean values. The user will have an slider input, in order to choose whether he or she wants to include up to 5% the richest salaries or not, by doing so, the histogram of course changes so do the mean and median. 
 
-Since the dataset was not provided, I downloaded some datasets of example at [this webpage Kaggle](https://www.kaggle.com/datasets) It is a website for DataScientist it has several purposes but one of them is that it provides with free Datasets.
+Since the dataset was not provided, I downloaded some datasets of example at [this webpage Kaggle](https://www.kaggle.com/datasets), more specifically the [San Francisco city employee salaries data](https://www.kaggle.com/kaggle/sf-salaries). It is a website for DataScientist it has several purposes but one of them is that it provides with free Datasets.
 
 The problem with the particular dataset I used was that it has a lot of rows, and whenever the user changed the slider it was taking a lot of time to recalculate the histogram with the new percentage of richest salaries.
 Here's a preview of the application:
